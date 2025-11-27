@@ -1,0 +1,15 @@
+.text-uppercase{
+    background-color: beige;
+    border: 1px solid white;
+}
+
+.text-lowercase{
+    background-color: lightblue;
+    border: 1px solid white;
+}
+
+.text-capitalize{
+    background-color: orange;
+    border: 1px solid white;
+}
+
